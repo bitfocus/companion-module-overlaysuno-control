@@ -10,3 +10,5 @@ Allows you to control an overlay from [Overlays.uno](http://overlays.uno).
 The connection will then automatically build presets based on the current overlay, allowing you to setup your controls with a drag and drop!
 
 Need to control additional overlays? Simply add an additional connection for that overlay, repeating the steps above.
+
+[Full uno & Companion Setup Guide](https://resources.overlays.uno/post/bitfocus-companion)
